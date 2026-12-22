@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.log
+models/
+*.pyc
+.env
+fleetline_chats.sqlite3*
+.doc-preview/
+.streamlit/secrets.toml
+.env.*
+GitHub_Repository_Link.txt
+~$*

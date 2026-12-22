@@ -1,0 +1,44 @@
+{
+  "instance_id": "27cf41b2",
+  "grid_size": 25,
+  "terrain_cost": {
+    "road": 3,
+    "grass": 4,
+    "mud": 6,
+    "ford": 8
+  },
+  "obstacle_density": 0.233,
+  "start": [
+    5,
+    11
+  ],
+  "delivery_stops": [
+    [
+      19,
+      23
+    ],
+    [
+      15,
+      14
+    ],
+    [
+      4,
+      22
+    ],
+    [
+      6,
+      21
+    ],
+    [
+      21,
+      17
+    ]
+  ],
+  "adversary": "blocker",
+  "slip_probability": 0.16,
+  "adversary_search_depth": 5,
+  "twists": [
+    "wind_drift",
+    "fuel_limit_with_charging_stations"
+  ]
+}
